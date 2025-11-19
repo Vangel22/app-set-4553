@@ -1,0 +1,28 @@
+- Dodadete go cars/recepies/books modelot i handler-ot da funkcionira preku proxy
+
+{
+    "db": {
+        "url": "http://127.0.0.1",
+        "username": "",
+        "password": "",
+        "dbname": "",
+        "host": "cluster0.12jzasd.mongodb.net" -> promenete go
+    },
+    "security": {
+        "jwt_secret": "secret"
+    },
+    "services": {
+        "storage": {
+            "port": 10001
+        },
+        "auth": {
+            "port": 10002
+        },
+        "posts": {
+            "port": 10003
+        },
+        "proxy": {
+            "port": 3000
+        }
+    }
+}
